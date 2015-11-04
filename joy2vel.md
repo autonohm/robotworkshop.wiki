@@ -1,5 +1,8 @@
 # Compiling joy2vel Package
+Generate Makefile from CMakeLists.txt
 `cmake .`
+
+Compile node
 `make `
 
 
